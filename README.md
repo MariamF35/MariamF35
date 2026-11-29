@@ -20,7 +20,7 @@
 <img src="https://img.shields.io/badge/Portfolio-FF4088?style=for-the-badge&logo=google-chrome&logoColor=white"/>
 </a>
 
-<a href="https://drive.google.com/file/d/1kJhWzrlUJ2BUEg7M1eT2b2zqaJEz8nKU/view?usp=sharing">
+<a href="https://drive.google.com/file/d/1z08YjRtUDwf-rtb1bV_WQWHPXtYjd2PX/view?usp=sharing">
 <img src="https://img.shields.io/badge/Resume-65c0fc?style=for-the-badge&logo=readthedocs&logoColor=white"/>
 </a>
 
